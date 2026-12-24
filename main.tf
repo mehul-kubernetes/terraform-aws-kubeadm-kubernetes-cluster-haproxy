@@ -37,6 +37,8 @@ module "haproxy" {
 module "controlplane01" {
   source = "./modules/04-ec2"
 
+  depends_on = [module.haproxy]
+
   instances          = { controlplane01 = var.instances["controlplane01"] }
   subnet_ids         = module.vpc.subnet_ids
   security_group_ids = module.security_group.security_group_ids
