@@ -85,7 +85,7 @@ module "workernode01" {
 module "workernode02" {
   source = "./modules/04-ec2"
 
-  depends_on = [module.node01]
+  depends_on = [module.workernode01]
 
   instances          = { workernode02 = var.instances["workernode02"] }
   subnet_ids         = module.vpc.subnet_ids
