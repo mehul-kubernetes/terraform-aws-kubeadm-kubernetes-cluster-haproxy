@@ -180,7 +180,7 @@ instances = {
     ]
   }
 
-  node01 = {
+  workernode01 = {
 
     ami_id        = "ami-03a112ae6a20795ec"
     instance_type = "t3.micro"
@@ -196,12 +196,12 @@ instances = {
       "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/config-node01.sh",
       "sudo sh config-node01.sh",
 
-      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-node.sh",
-      "sudo sh join-node.sh",
+      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-workernode.sh",
+      "sudo sh join-workernode.sh",
     ]
   }
 
-  node02 = {
+  workernode02 = {
 
     ami_id        = "ami-03a112ae6a20795ec"
     instance_type = "t3.micro"
@@ -217,8 +217,8 @@ instances = {
       "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/config-node02.sh",
       "sudo sh config-node02.sh",
 
-      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-node.sh",
-      "sudo sh join-node.sh"
+      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-workernode.sh",
+      "sudo sh join-workernode.sh"
     ]
   }
 }
