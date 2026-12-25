@@ -190,7 +190,7 @@ instances = {
     subnet_key    = "k8s-cluster-public-subnet"
     sg_key        = "k8s-cluster-sg"
     key_pair      = "k8s-cluster-keypair"
-    instance_name = "node01"
+    instance_name = "workernode01"
     private_ip    = "173.30.1.14"
 
     ssh_user = "ubuntu"
@@ -211,7 +211,7 @@ instances = {
     subnet_key    = "k8s-cluster-public-subnet"
     sg_key        = "k8s-cluster-sg"
     key_pair      = "k8s-cluster-keypair"
-    instance_name = "node02"
+    instance_name = "workernode02"
     private_ip    = "173.30.1.15"
 
     ssh_user = "ubuntu"
