@@ -163,7 +163,6 @@ instances = {
       "sudo sh join-controlplane02-token.sh",
     ]
   }
-
   controlplane03 = {
 
     ami_id        = "ami-03a112ae6a20795ec"
@@ -181,7 +180,6 @@ instances = {
       "sudo sh config-controlplane03.sh",
       "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-controlplane03-token.sh",
       "sudo sh join-controlplane03-token.sh",
-
     ]
   }
 

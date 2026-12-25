@@ -70,24 +70,24 @@ module "controlplane03" {
   private_key_pems   = module.key_pair.private_key_pems
 }
 
-module "node01" {
+module "workernode01" {
   source = "./modules/04-ec2"
 
   depends_on = [module.controlplane03]
 
-  instances          = { node01 = var.instances["node01"] }
+  instances          = { workernode01 = var.instances["workernode01"] }
   subnet_ids         = module.vpc.subnet_ids
   security_group_ids = module.security_group.security_group_ids
   key_pair_names     = module.key_pair.key_pair_names
   private_key_pems   = module.key_pair.private_key_pems
 }
 
-module "node02" {
+module "workernode02" {
   source = "./modules/04-ec2"
 
   depends_on = [module.node01]
 
-  instances          = { node02 = var.instances["node02"] }
+  instances          = { workernode02 = var.instances["workernode02"] }
   subnet_ids         = module.vpc.subnet_ids
   security_group_ids = module.security_group.security_group_ids
   key_pair_names     = module.key_pair.key_pair_names
