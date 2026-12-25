@@ -159,6 +159,8 @@ instances = {
     commands = [
       "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/config-controlplane02.sh",
       "sudo sh config-controlplane02.sh",
+      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-controlplane02-token.sh",
+      "sudo sh join-controlplane02-token.sh",
     ]
   }
 
@@ -177,6 +179,9 @@ instances = {
     commands = [
       "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/config-controlplane03.sh",
       "sudo sh config-controlplane03.sh",
+      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-controlplane03-token.sh",
+      "sudo sh join-controlplane03-token.sh",
+
     ]
   }
 
