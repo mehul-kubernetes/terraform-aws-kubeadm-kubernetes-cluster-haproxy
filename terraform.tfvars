@@ -201,8 +201,8 @@ instances = {
       "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/config-workernode01.sh",
       "sudo sh config-workernode01.sh",
 
-      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-workernode.sh",
-      "sudo sh join-workernode.sh",
+      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-workernode01-token.sh",
+      "sudo sh join-workernode01-token.sh",
     ]
   }
 
@@ -222,8 +222,8 @@ instances = {
       "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/config-workernode02.sh",
       "sudo sh config-workernode02.sh",
 
-      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-workernode.sh",
-      "sudo sh join-workernode.sh"
+      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/join-workernode02-token.sh",
+      "sudo sh join-workernode02-token.sh"
     ]
   }
 }
