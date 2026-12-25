@@ -121,8 +121,8 @@ instances = {
     ssh_user = "ubuntu"
 
     commands = [
-      # "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/config-haproxy.sh",
-      # "sudo sh config-haproxy.sh",
+      "sudo wget https://raw.githubusercontent.com/mehul-kubernetes/k8scluster-config-scripts/refs/heads/main/haproxy/aws/config-haproxy.sh",
+      "sudo sh config-haproxy.sh",
     ]
   }
 
