@@ -150,6 +150,14 @@ Type `yes` when prompted. Because instances are created and provisioned sequenti
    ```bash
    terraform output instance_public_ips
    ```
+   Or query it directly via the AWS CLI:
+   ```bash
+   aws ec2 describe-instances \
+     --region us-east-2 \
+     --filters "Name=tag:Name,Values=controlplane01" "Name=instance-state-name,Values=running" \
+     --query "Reservations[].Instances[].PublicIpAddress" \
+     --output text
+   ```
 
 2. **SSH into `controlplane01`** using the generated private key:
    ```bash
