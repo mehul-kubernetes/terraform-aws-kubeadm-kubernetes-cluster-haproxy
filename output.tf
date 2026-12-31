@@ -46,3 +46,16 @@ output "key_pair_names" {
 output "private_key_paths" {
   value = module.key_pair.private_key_paths
 }
+
+# EC2 Instances
+
+output "instance_public_ips" {
+  value = merge(
+    module.haproxy.instance_public_ips,
+    module.controlplane01.instance_public_ips,
+    module.controlplane02.instance_public_ips,
+    module.controlplane03.instance_public_ips,
+    module.workernode01.instance_public_ips,
+    module.workernode02.instance_public_ips,
+  )
+}

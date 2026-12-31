@@ -51,7 +51,7 @@ Each node automatically downloads and executes its corresponding setup and join 
 ├── versions.tf              # Terraform (>= 1.12.0) and AWS provider (~> 6.0) constraints
 ├── variables.tf             # Root input variable definitions
 ├── terraform.tfvars         # Default values (us-east-2, CIDRs, SG rules, EC2 nodes)
-├── output.tf                # Root outputs (VPC, SG, and KeyPair details)
+├── output.tf                # Root outputs (VPC, SG, KeyPair, and EC2 public IPs)
 └── modules/
     ├── 01-vpc/              # VPC, public subnet, IGW, default route table & association
     ├── 02-securitygroup/    # Dynamic ingress/egress security group rules
@@ -146,13 +146,9 @@ Type `yes` when prompted. Because instances are created and provisioned sequenti
 
 ## Accessing and Verifying the Cluster
 
-1. **Find the public IP of `controlplane01`** via the AWS Console or AWS CLI:
+1. **Get the public IP of `controlplane01`** from Terraform outputs:
    ```bash
-   aws ec2 describe-instances \
-     --region us-east-2 \
-     --filters "Name=tag:Name,Values=controlplane01" "Name=instance-state-name,Values=running" \
-     --query "Reservations[].Instances[].PublicIpAddress" \
-     --output text
+   terraform output instance_public_ips
    ```
 
 2. **SSH into `controlplane01`** using the generated private key:
@@ -182,6 +178,7 @@ Type `yes` when prompted. Because instances are created and provisioned sequenti
 - `key_pair_ids`
 - `key_pair_names`
 - `private_key_paths`
+- `instance_public_ips` — Map of each EC2 instance name (`haproxy`, `controlplane01`–`03`, `workernode01`–`02`) to its public IP address
 
 ---
 
